@@ -1,0 +1,9 @@
+﻿<Application x:Class="Liber_Tea_Customer_Directory.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Liber_Tea_Customer_Directory"
+             StartupUri="Views/CustomerDirectory.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>

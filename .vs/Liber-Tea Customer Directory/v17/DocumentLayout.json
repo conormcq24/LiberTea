@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|d:\\programming projects\\liber-tea\\customer directory\\liber-tea customer directory\\liber-tea customer directory\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|solutionrelative:liber-tea customer directory\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|d:\\programming projects\\liber-tea\\customer directory\\liber-tea customer directory\\liber-tea customer directory\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|solutionrelative:liber-tea customer directory\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|d:\\programming projects\\liber-tea\\customer directory\\liber-tea customer directory\\liber-tea customer directory\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|solutionrelative:liber-tea customer directory\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|d:\\programming projects\\liber-tea\\customer directory\\liber-tea customer directory\\liber-tea customer directory\\viewmodels\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|solutionrelative:liber-tea customer directory\\viewmodels\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|d:\\programming projects\\liber-tea\\customer directory\\liber-tea customer directory\\liber-tea customer directory\\views\\customerdirectory.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|solutionrelative:liber-tea customer directory\\views\\customerdirectory.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|d:\\programming projects\\liber-tea\\customer directory\\liber-tea customer directory\\liber-tea customer directory\\views\\customerdirectory.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|solutionrelative:liber-tea customer directory\\views\\customerdirectory.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|d:\\programming projects\\liber-tea\\customer directory\\liber-tea customer directory\\liber-tea customer directory\\liber-tea customer directory.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|solutionrelative:liber-tea customer directory\\liber-tea customer directory.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|d:\\programming projects\\liber-tea\\customer directory\\liber-tea customer directory\\liber-tea customer directory\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|solutionrelative:liber-tea customer directory\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|d:\\programming projects\\liber-tea\\customer directory\\liber-tea customer directory\\liber-tea customer directory\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|solutionrelative:liber-tea customer directory\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\conor\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|d:\\programming projects\\liber-tea\\customer directory\\liber-tea customer directory\\liber-tea customer directory\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{90BA5D07-447A-49F8-9A3C-D4EC27C3E738}|Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj|solutionrelative:liber-tea customer directory\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\README.md",
+              "RelativeDocumentMoniker": "Liber-Tea Customer Directory\\README.md",
+              "ToolTip": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\README.md",
+              "RelativeToolTip": "Liber-Tea Customer Directory\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-08-21T20:18:59.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Liber-Tea Customer Directory\\AssemblyInfo.cs",
+              "ToolTip": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\AssemblyInfo.cs",
+              "RelativeToolTip": "Liber-Tea Customer Directory\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T16:36:03.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Liber-Tea Customer Directory.csproj",
+              "DocumentMoniker": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj",
+              "RelativeDocumentMoniker": "Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj",
+              "ToolTip": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj",
+              "RelativeToolTip": "Liber-Tea Customer Directory\\Liber-Tea Customer Directory.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-21T15:50:23.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "Liber-Tea Customer Directory\\Services\\CustomerService.cs",
+              "ToolTip": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\Services\\CustomerService.cs",
+              "RelativeToolTip": "Liber-Tea Customer Directory\\Services\\CustomerService.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAAALEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:43:54.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerViewModel.cs",
+              "DocumentMoniker": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\ViewModels\\CustomerViewModel.cs",
+              "RelativeDocumentMoniker": "Liber-Tea Customer Directory\\ViewModels\\CustomerViewModel.cs",
+              "ToolTip": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\ViewModels\\CustomerViewModel.cs",
+              "RelativeToolTip": "Liber-Tea Customer Directory\\ViewModels\\CustomerViewModel.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAYwHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:54:03.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerDirectory.xaml",
+              "DocumentMoniker": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\Views\\CustomerDirectory.xaml",
+              "RelativeDocumentMoniker": "Liber-Tea Customer Directory\\Views\\CustomerDirectory.xaml",
+              "ToolTip": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\Views\\CustomerDirectory.xaml",
+              "RelativeToolTip": "Liber-Tea Customer Directory\\Views\\CustomerDirectory.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-21T14:32:03.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerDirectory.xaml.cs",
+              "DocumentMoniker": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\Views\\CustomerDirectory.xaml.cs",
+              "RelativeDocumentMoniker": "Liber-Tea Customer Directory\\Views\\CustomerDirectory.xaml.cs",
+              "ToolTip": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\Views\\CustomerDirectory.xaml.cs",
+              "RelativeToolTip": "Liber-Tea Customer Directory\\Views\\CustomerDirectory.xaml.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAkwLoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:32:01.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Liber-Tea Customer Directory\\Models\\Customer.cs",
+              "ToolTip": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\Models\\Customer.cs",
+              "RelativeToolTip": "Liber-Tea Customer Directory\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:36:34.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\conor\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\conor\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs [Read Only]",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACwAAAADAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:55:22.003Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\App.xaml",
+              "RelativeDocumentMoniker": "Liber-Tea Customer Directory\\App.xaml",
+              "ToolTip": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\App.xaml",
+              "RelativeToolTip": "Liber-Tea Customer Directory\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-21T14:56:21.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Liber-Tea Customer Directory\\App.xaml.cs",
+              "ToolTip": "D:\\Programming Projects\\Liber-Tea\\Customer Directory\\Liber-Tea Customer Directory\\Liber-Tea Customer Directory\\App.xaml.cs",
+              "RelativeToolTip": "Liber-Tea Customer Directory\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:42:29.712Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

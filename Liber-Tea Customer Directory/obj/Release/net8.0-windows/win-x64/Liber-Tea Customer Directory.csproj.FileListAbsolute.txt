@@ -1,0 +1,28 @@
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\data.db
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.exe
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.deps.json
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.runtimeconfig.json
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.dll
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.pdb
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\CommunityToolkit.Mvvm.dll
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\Microsoft.Data.Sqlite.dll
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\SQLitePCLRaw.batteries_v2.dll
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\SQLitePCLRaw.core.dll
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\bin\Release\net8.0-windows\win-x64\e_sqlite3.dll
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.csproj.AssemblyReference.cache
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Views\CustomerDirectory.baml
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Views\CustomerDirectory.g.cs
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\App.g.cs
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory_MarkupCompile.cache
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.g.resources
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.AssemblyInfoInputs.cache
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.AssemblyInfo.cs
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.csproj.CoreCompileInputs.cache
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Liber-Te.7F9873EE.Up2Date
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.dll
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\refint\Liber-Tea Customer Directory.dll
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.pdb
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\Liber-Tea Customer Directory.genruntimeconfig.cache
+D:\Programming Projects\Liber-Tea\Customer Directory\Liber-Tea Customer Directory\Liber-Tea Customer Directory\obj\Release\net8.0-windows\win-x64\ref\Liber-Tea Customer Directory.dll
